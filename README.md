@@ -108,6 +108,10 @@ Look for lines containing "APC mini mk2" to see script status messages.
 - **Vendor ID:** 2536 (Akai Professional)
 - **Product ID:** 79 (APC Mini MK2)
 
+## Disclaimer
+
+This software is provided "as is", without warranty of any kind. The author is not responsible for any damage to your computer, Ableton Live installation, or any other problems that may occur from using this script. Use at your own risk.
+
 ## License
 
 MIT License - see [LICENSE](LICENSE)

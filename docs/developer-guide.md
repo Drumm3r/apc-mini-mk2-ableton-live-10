@@ -720,3 +720,7 @@ This only checks syntax, not import resolution (since `_Framework` is unavailabl
 | Buttons unresponsive | Control not registered in any layer, wrong MIDI note/channel |
 | Drum pads don't light up | Not in drum pad mode, no drum rack on track, `_send_midi_fn` is None |
 | Mode switch causes glitch | Missing `reset_button_on_exchange = nop` or priority conflict |
+
+## Disclaimer
+
+This software is provided "as is", without warranty of any kind. The author is not responsible for any damage to your computer, Ableton Live installation, or any other problems that may occur from using this script. Use at your own risk.

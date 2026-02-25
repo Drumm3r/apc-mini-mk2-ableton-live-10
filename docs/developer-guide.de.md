@@ -720,3 +720,7 @@ Dies prüft nur die Syntax, nicht die Import-Auflösung (da `_Framework` außerh
 | Buttons reagieren nicht | Control in keinem Layer registriert, falsche MIDI-Note/Kanal |
 | Drum-Pads leuchten nicht | Nicht im Drum-Pad-Modus, kein Drum Rack auf Track, `_send_midi_fn` ist None |
 | Moduswechsel verursacht Glitch | Fehlende `reset_button_on_exchange = nop` oder Prioritäts-Konflikt |
+
+## Haftungsausschluss
+
+Diese Software wird "wie besehen" zur Verfügung gestellt, ohne jegliche Gewährleistung. Der Autor übernimmt keine Haftung für Schäden an deinem Computer, deiner Ableton Live Installation oder sonstige Probleme, die durch die Nutzung dieses Scripts entstehen können. Die Nutzung erfolgt auf eigene Gefahr.

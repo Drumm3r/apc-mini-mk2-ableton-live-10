@@ -381,3 +381,7 @@ In Select mode, the LED indicator on track buttons does not dynamically update w
 - **macOS:** `~/Library/Preferences/Ableton/Live 10/Log.txt`
 
 Look for lines containing `APC mini mk2` to see script status messages.
+
+## Disclaimer
+
+This software is provided "as is", without warranty of any kind. The author is not responsible for any damage to your computer, Ableton Live installation, or any other problems that may occur from using this script. Use at your own risk.
